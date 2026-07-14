@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading...</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100">
+    <div
+      id="loading"
+      class="fixed inset-0 bg-gray-100 flex flex-col items-center justify-center gap-4 z-50 transition-opacity duration-500"
+    >
+      <div
+        class="w-16 h-16 border-4 border-blue-200 border-t-blue-600 rounded-full animate-spin"
+      ></div>
+      <p
+        class="text-gray-700 text-lg font-semibold animate-pulse tracking-wide"
+      >
+        Yüklənir...
+      </p>
+    </div>
+
+    <div id="main-content" class="hidden">
+      <div class="min-h-screen flex flex-col justify-center items-center p-5">
+        <h1 class="text-3xl font-bold text-emerald-600 mb-4 animate-bounce">
+          Salam! Səhifə Hazırdır.
+        </h1>
+        <p class="text-gray-600">
+          Bura bütün HTML kodlarını yerləşdirə bilərsən.
+        </p>
+      </div>
+    </div>
+
+    <script src="./load.js"></script>
+  </body>
+</html>
